@@ -1,84 +1,275 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CLOUSET — Privacy Policy</title>
-<style>
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #2C2C2C; background: #FAFAF9; line-height: 1.7; padding: 40px 24px 80px; max-width: 680px; margin: 0 auto; }
-  h1 { font-size: 28px; font-weight: 800; margin-bottom: 8px; color: #B38E8C; }
-  h2 { font-size: 18px; font-weight: 700; margin-top: 32px; margin-bottom: 8px; color: #2C2C2C; }
-  p, li { font-size: 15px; color: #555; margin-bottom: 12px; }
-  ul { padding-left: 20px; }
-  .date { font-size: 13px; color: #9A9A9A; margin-bottom: 32px; }
-  a { color: #B38E8C; }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CLOUSET — Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'SF Pro', 'Segoe UI', Roboto, sans-serif;
+      background: #FAFAF9;
+      color: #2C2C2C;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+    header {
+      border-bottom: 1px solid #ECEAE7;
+      padding-bottom: 20px;
+      margin-bottom: 32px;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      margin: 0 0 8px;
+      color: #2C2C2C;
+    }
+    .meta {
+      color: #9A9A9A;
+      font-size: 14px;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      margin: 32px 0 12px;
+      color: #B38E8C;
+    }
+    h3 {
+      font-size: 15px;
+      font-weight: 600;
+      margin: 20px 0 8px;
+      color: #2C2C2C;
+    }
+    p, li { font-size: 15px; color: #2C2C2C; }
+    ul { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    strong { font-weight: 600; }
+    a { color: #B38E8C; }
+    .placeholder {
+      background: #FFF3E8;
+      color: #B8692C;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+    footer {
+      border-top: 1px solid #ECEAE7;
+      margin-top: 48px;
+      padding-top: 20px;
+      color: #9A9A9A;
+      font-size: 13px;
+      text-align: center;
+    }
+  </style>
 </head>
 <body>
+  <main>
+    <header>
+      <h1>Privacy Policy</h1>
+      <div class="meta">CLOUSET · Last updated: April 20, 2026</div>
+    </header>
 
-<h1>Privacy Policy</h1>
-<p class="date">Effective date: April 8, 2026</p>
+    <p>
+      This Privacy Policy describes how CLOUSET ("we", "us", or "our") collects, uses,
+      and protects your information when you use the CLOUSET mobile application
+      (the "App"). By using the App, you agree to the collection and use of information
+      in accordance with this policy.
+    </p>
 
-<p>CLOUSET ("we", "our", "the app") is an AI-powered digital wardrobe application. We respect your privacy and are committed to protecting your personal data. This policy explains what data we collect, how we use it, and your rights.</p>
+    <h2>1. Information We Collect</h2>
 
-<h2>1. Data We Collect</h2>
-<p>CLOUSET collects the following data:</p>
-<ul>
-  <li><strong>Clothing photos</strong> — Images you upload from your camera or photo library to build your digital wardrobe.</li>
-  <li><strong>Wardrobe metadata</strong> — Item attributes such as type, color, category, season, occasion, and notes you provide.</li>
-  <li><strong>Outfit records</strong> — Combinations of items you create and calendar entries for daily outfit logging.</li>
-  <li><strong>Language preference</strong> — Your chosen display language (English or French), stored locally on your device.</li>
-  <li><strong>Anonymous identifier</strong> — A randomly generated user ID created by Firebase Authentication. We do not collect your name, email, phone number, or any other personally identifiable information.</li>
-</ul>
+    <h3>1.1 Account Information</h3>
+    <p>When you sign in with Apple, we receive:</p>
+    <ul>
+      <li>A unique Apple identifier (Sign in with Apple user ID)</li>
+      <li>Your email address (real or Apple's private relay address, depending on your choice)</li>
+      <li>Your name, if you choose to share it</li>
+    </ul>
 
-<h2>2. How We Use Your Data</h2>
-<ul>
-  <li><strong>AI image analysis</strong> — Your clothing photos are sent to our secure server, which uses Anthropic (Claude) AI to identify item attributes (type, color, season, occasion).</li>
-  <li><strong>AI image generation</strong> — Your photos are processed by OpenAI (gpt-image-1) to generate clean product-style images and outfit previews.</li>
-  <li><strong>Data storage</strong> — Your wardrobe data is stored in Google Firebase (Firestore) linked to your anonymous user ID.</li>
-  <li><strong>App functionality</strong> — All collected data is used solely to provide wardrobe management, outfit creation, and style planning features.</li>
-</ul>
+    <h3>1.2 Content You Create</h3>
+    <p>When you use the App, we store:</p>
+    <ul>
+      <li>Photos of clothing items you upload</li>
+      <li>AI-generated product images derived from your photos</li>
+      <li>Clothing metadata (category, color, season, occasion, notes, purchase date, purchase link)</li>
+      <li>Outfit combinations you create</li>
+      <li>Weekly planner entries</li>
+    </ul>
 
-<h2>3. Third-Party Services</h2>
-<p>We use the following third-party services to operate CLOUSET:</p>
-<ul>
-  <li><strong>Google Firebase</strong> (Authentication, Firestore) — Data storage and anonymous authentication. <a href="https://firebase.google.com/support/privacy" target="_blank">Firebase Privacy Policy</a></li>
-  <li><strong>Anthropic (Claude AI)</strong> — Clothing image analysis. <a href="https://www.anthropic.com/privacy" target="_blank">Anthropic Privacy Policy</a></li>
-  <li><strong>OpenAI (gpt-image-1)</strong> — Product image and outfit image generation. <a href="https://openai.com/privacy" target="_blank">OpenAI Privacy Policy</a></li>
-</ul>
-<p>Your photos are transmitted securely (HTTPS) to these services for processing. We do not sell, rent, or share your data with any other third parties.</p>
+    <h3>1.3 Subscription Information</h3>
+    <p>If you subscribe to CLOUSET Plus, we receive and store:</p>
+    <ul>
+      <li>Subscription status (active, cancelled, expired)</li>
+      <li>Plan type (monthly or yearly)</li>
+      <li>Subscription renewal and expiration dates</li>
+    </ul>
+    <p>
+      We do <strong>not</strong> receive or store your payment card, bank account,
+      or Apple ID password. All payment processing happens within Apple's secure
+      systems.
+    </p>
 
-<h2>4. Data Storage and Security</h2>
-<ul>
-  <li>All data is stored on Google Firebase servers located in Europe (europe-west1).</li>
-  <li>Data is linked to an anonymous user ID — we cannot identify you personally.</li>
-  <li>Images are compressed before storage to minimize data usage.</li>
-  <li>We use industry-standard encryption for data in transit (TLS/HTTPS).</li>
-</ul>
+    <h3>1.4 Technical Information</h3>
+    <p>We may automatically collect:</p>
+    <ul>
+      <li>Device type and iOS version</li>
+      <li>App version</li>
+      <li>Crash reports and error logs (to fix bugs)</li>
+      <li>Anonymized usage statistics</li>
+    </ul>
 
-<h2>5. Data Retention</h2>
-<p>Your wardrobe data is retained as long as your anonymous account exists. Since accounts are anonymous, data may be lost if you uninstall the app or clear app data, as there is no way to recover an anonymous account.</p>
+    <h2>2. How We Use Your Information</h2>
+    <ul>
+      <li>To provide, maintain, and improve the App's features</li>
+      <li>To process your clothing photos with AI and return recognition results</li>
+      <li>To generate product-style images of your clothing and outfits</li>
+      <li>To sync your wardrobe across your devices</li>
+      <li>To validate subscription status and unlock Plus features</li>
+      <li>To communicate with you about important updates or subscription changes</li>
+      <li>To prevent abuse and enforce our Terms of Service</li>
+    </ul>
 
-<h2>6. Your Rights</h2>
-<ul>
-  <li>You can delete any individual item or outfit within the app at any time.</li>
-  <li>You can request complete deletion of your data by contacting us.</li>
-  <li>Since we use anonymous authentication, we do not have the ability to identify you or link your data to your real identity.</li>
-</ul>
+    <h2>3. Third-Party Services</h2>
+    <p>
+      CLOUSET relies on trusted third-party services to provide its functionality.
+      Your data may be processed by these providers:
+    </p>
 
-<h2>7. Children's Privacy</h2>
-<p>CLOUSET is not directed at children under 13. We do not knowingly collect data from children under 13. If you believe a child has provided us with data, please contact us and we will delete it.</p>
+    <h3>3.1 Apple</h3>
+    <ul>
+      <li><strong>Sign in with Apple</strong> — authentication</li>
+      <li><strong>App Store / StoreKit</strong> — subscription purchase and billing</li>
+      <li>Governed by <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a></li>
+    </ul>
 
-<h2>8. Analytics and Tracking</h2>
-<p>CLOUSET does not use any third-party analytics, advertising, or tracking services. We do not track your behavior, display ads, or share data with advertisers.</p>
+    <h3>3.2 Google Firebase</h3>
+    <ul>
+      <li><strong>Firebase Authentication</strong> — user session management</li>
+      <li><strong>Cloud Firestore</strong> — storing your wardrobe, outfits, and planner data</li>
+      <li><strong>Firebase Storage</strong> — storing your uploaded and AI-generated images</li>
+      <li><strong>Cloud Functions</strong> — running AI processing on our secure backend (hosted in the europe-west1 region)</li>
+      <li>Governed by <a href="https://policies.google.com/privacy">Google's Privacy Policy</a></li>
+    </ul>
 
-<h2>9. Changes to This Policy</h2>
-<p>We may update this privacy policy from time to time. Any changes will be reflected on this page with an updated effective date.</p>
+    <h3>3.3 Anthropic (Claude AI)</h3>
+    <ul>
+      <li>When you upload a clothing photo, the image is sent to Anthropic's Claude API for attribute recognition (type, color, season, occasion)</li>
+      <li>When you create an outfit, selected item metadata is sent to Claude to validate the outfit and generate a styling prompt</li>
+      <li>Anthropic does not train models on API inputs by default. See <a href="https://www.anthropic.com/legal/privacy">Anthropic's Privacy Policy</a></li>
+    </ul>
 
-<h2>10. Contact Us</h2>
-<p>If you have any questions about this privacy policy or your data, please contact us at:</p>
-<p><a href="mailto:weihanwang13@gmail.com">weihanwang13@gmail.com</a></p>
+    <h3>3.4 OpenAI</h3>
+    <ul>
+      <li>Your clothing photos and outfit prompts are sent to OpenAI's gpt-image-1 model to generate product images and outfit previews</li>
+      <li>OpenAI does not use API data to train models. See <a href="https://openai.com/policies/privacy-policy">OpenAI's Privacy Policy</a></li>
+    </ul>
 
+    <h3>3.5 RevenueCat</h3>
+    <ul>
+      <li>We use RevenueCat to manage subscription state (activation, renewal, cancellation)</li>
+      <li>RevenueCat receives your subscription identifier and purchase metadata, but not payment details</li>
+      <li>See <a href="https://www.revenuecat.com/privacy/">RevenueCat's Privacy Policy</a></li>
+    </ul>
+
+    <h2>4. Data Retention</h2>
+    <p>
+      We retain your data as long as your account is active. You can delete individual
+      wardrobe items or outfits at any time within the App.
+    </p>
+    <p>
+      To delete your entire account and all associated data, please contact us at
+      weihanwang13@gmail.com. We will delete your data
+      within 30 days of receiving a verified request.
+    </p>
+
+    <h2>5. Your Rights</h2>
+    <p>You have the right to:</p>
+    <ul>
+      <li><strong>Access</strong> the personal data we hold about you</li>
+      <li><strong>Correct</strong> inaccurate data</li>
+      <li><strong>Delete</strong> your account and data</li>
+      <li><strong>Export</strong> your data (contact us for a copy)</li>
+      <li><strong>Withdraw consent</strong> to processing at any time</li>
+      <li><strong>Object</strong> to processing based on legitimate interests</li>
+      <li><strong>Lodge a complaint</strong> with a data protection authority (if you are in the EU/UK)</li>
+    </ul>
+
+    <h2>6. GDPR (for EU Residents)</h2>
+    <p>
+      If you are in the European Economic Area, CLOUSET acts as the data controller
+      for your personal information. The legal bases for our processing are:
+    </p>
+    <ul>
+      <li><strong>Contract</strong> — to provide the service you requested</li>
+      <li><strong>Consent</strong> — for optional features</li>
+      <li><strong>Legitimate interests</strong> — to improve our service and prevent abuse</li>
+    </ul>
+    <p>
+      You can exercise your GDPR rights by contacting
+      weihanwang13@gmail.com.
+    </p>
+
+    <h2>7. CCPA (for California Residents)</h2>
+    <p>
+      California residents have additional rights under the California Consumer Privacy
+      Act, including the right to know what personal information is collected, the right
+      to delete personal information, and the right to opt out of the sale of personal
+      information.
+    </p>
+    <p>
+      CLOUSET does <strong>not sell</strong> your personal information to third parties.
+    </p>
+
+    <h2>8. Children's Privacy</h2>
+    <p>
+      CLOUSET is not directed to children under 13 (or the equivalent minimum age in your
+      jurisdiction). We do not knowingly collect personal information from children. If you
+      believe a child has provided us with personal information, please contact us and we
+      will delete it promptly.
+    </p>
+
+    <h2>9. International Data Transfers</h2>
+    <p>
+      Your data may be transferred to and processed in countries other than the one
+      where you reside, including the United States (for AI processing) and European
+      Union (for Firebase backend). These transfers are protected by standard
+      contractual clauses and/or other appropriate safeguards.
+    </p>
+
+    <h2>10. Security</h2>
+    <p>
+      We take reasonable technical and organizational measures to protect your data,
+      including HTTPS encryption, Firebase security rules restricting data access to
+      authenticated users only, and server-side API key protection. No method of
+      transmission over the Internet is 100% secure, however.
+    </p>
+
+    <h2>11. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. The "Last updated" date at
+      the top of this page will reflect any changes. Continued use of the App after
+      changes constitutes acceptance of the revised policy.
+    </p>
+
+    <h2>12. Contact Us</h2>
+    <p>
+      Questions or concerns about this Privacy Policy? Contact us at:
+    </p>
+    <ul>
+      <li>Email: weihanwang13@gmail.com</li>
+      <li>Developer: Weihan Wang (CLOUSET)</li>
+    </ul>
+
+    <footer>
+      © 2026 CLOUSET. All rights reserved.
+    </footer>
+  </main>
 </body>
 </html>
